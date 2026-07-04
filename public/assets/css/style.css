@@ -1,0 +1,120 @@
+:root {
+  --primary: #1a5f4a;
+  --primary-dark: #10402f;
+  --accent: #d9a441;
+  --bg: #f4f6f5;
+  --card: #ffffff;
+  --text: #1f2a27;
+  --muted: #6b7772;
+  --border: #e1e6e3;
+  --success: #1a7f4a;
+  --danger: #b3261e;
+  --pending: #a8721b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.navbar {
+  background: var(--primary-dark);
+  color: #fff;
+  padding: 14px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.navbar .brand { font-weight: 700; font-size: 18px; color: #fff; }
+.navbar .brand span { color: var(--accent); }
+.navbar nav a { color: #e6ede9; margin-left: 18px; font-size: 14px; }
+.navbar nav a:hover { color: var(--accent); text-decoration: none; }
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 28px 20px 60px;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+
+.auth-card {
+  max-width: 420px;
+  margin: 60px auto;
+}
+
+h1 { font-size: 24px; margin-top: 0; }
+h2 { font-size: 19px; }
+.muted { color: var(--muted); font-size: 14px; }
+
+.form-group { margin-bottom: 16px; }
+.form-group label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; color: var(--text); }
+.form-group input, .form-group select, .form-group textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fff;
+}
+.form-row { display: flex; gap: 14px; }
+.form-row .form-group { flex: 1; }
+
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 6px;
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.btn:hover { background: var(--primary-dark); text-decoration: none; color: #fff; }
+.btn-danger { background: var(--danger); }
+.btn-danger:hover { background: #7a1a15; }
+.btn-secondary { background: #fff; color: var(--primary); border: 1px solid var(--primary); }
+.btn-secondary:hover { background: #eef5f1; color: var(--primary); }
+.btn-sm { padding: 6px 12px; font-size: 13px; }
+
+.alert { padding: 12px 16px; border-radius: 6px; margin-bottom: 18px; font-size: 14px; }
+.alert-error { background: #fdecea; color: var(--danger); border: 1px solid #f4c6c1; }
+.alert-success { background: #e8f5ec; color: var(--success); border: 1px solid #b9dfc4; }
+
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+th { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .03em; }
+
+.badge { padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+.badge-Pending { background: #fbeed6; color: var(--pending); }
+.badge-Approved { background: #dff2e5; color: var(--success); }
+.badge-Rejected { background: #fbe0de; color: var(--danger); }
+
+.stats { display: flex; gap: 16px; margin-bottom: 20px; flex-wrap: wrap; }
+.stat { flex: 1; min-width: 140px; background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.stat .num { font-size: 26px; font-weight: 700; }
+.stat .label { font-size: 12px; color: var(--muted); text-transform: uppercase; }
+
+.clearance-id { font-family: 'Courier New', monospace; font-weight: 700; color: var(--primary-dark); }
+
+.unit-list { list-style: none; padding: 0; margin: 0; }
+.unit-list li { display: flex; justify-content: space-between; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--border); gap: 12px; flex-wrap: wrap; }
+.unit-list li:last-child { border-bottom: none; }
+
+.top-actions { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; flex-wrap: wrap; gap: 10px; }
+
+footer { text-align: center; padding: 30px; color: var(--muted); font-size: 13px; }
